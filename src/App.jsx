@@ -603,7 +603,7 @@ const TripReel = () => (
         {[
           { dest: "Saint Maarten", year: "2024", bg: "#1C3040", col: "1", row: "1/3",   img: "/photos/stmaarten.jpg" },
           { dest: "Alaska",    year: "2023", bg: "#2D3A2D", col: "2", row: "1",     img: "/photos/alaska.jpg" },
-          { dest: "Italy",     year: "2024", bg: "#3D2B1F", col: "3/5", row: "1",   img: "/photos/italy.mp4", video: true },
+          { dest: "Italy",     year: "2024", bg: "#3D2B1F", col: "3/5", row: "1",   img: "/photos/italyvid.mp4", video: true },
           { dest: "Greece",    year: "2024", bg: "#1C1C38", col: "2", row: "2",     img: "/photos/greece.jpg" },
           { dest: "Egypt",    year: "2023", bg: "#3D2A0A", col: "3", row: "2",     img: "/photos/egypt.JPEG" },
           { dest: "Hawaii",    year: "2023", bg: "#1E3828", col: "4", row: "2",     img: "/photos/hawaii.jpg" },
